@@ -1,4 +1,4 @@
-Commençons par le commencement:
+# Commençons par le commencement:
 - Tout d'abord faites un pull de l'image:
   - sudo docker pull tvial/docker-mailserver:latest
 - Ensuite télécharger les fichiers suivants:
@@ -21,3 +21,4 @@ Commençons par le commencement:
 - Il faut s'assurer par après que docker-compose est installé.
 - Si c'est le cas: 
   - sudo docker-compose up -d mail
+- Et nous sommes enfin prêt à utiliser notre serveur mail, il suffit de télécharger un client mail (par exemple thunderbird).
