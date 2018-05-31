@@ -6,7 +6,7 @@
   - curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
   - curl -o environnement.env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist
 
-    - Le premier fichier va servir pour stocker toute les fonctions dont nous auront besoin lors de la création du serveur.
+    - Le premier fichier va servir pour stocker toutes les fonctions dont nous aurons besoin lors de la création du serveur.
     - Le second est le fichier qui va servir à lancer le container avec toutes ces options (variables d'environnements, ports, 
   volume, nom de l'image, domaine de votre site, nom du container, ...).
     - Le dernier sert justement à stocker toutes les variables d'environnements qu'utilise le docker-compose (le fichier de 
@@ -15,9 +15,9 @@
   - sudo chmod 755 setup.sh
 - Ensuite, nous pouvons créer les divers utilisateurs mails:
   - ./setup.sh email add <user@domain> <password>
-- Pour plus de sécurité, on peut mettre une clé qui va chiffrer les mails que l'on envoie et que l'on reçoit:
+- Pour plus de sécurité, on peut mettre une clé qui va chiffrer les mails que l'on envoie et que l'on reçoit et vérifier que c'est bien un système autorisé:
   - ./setup.sh config dkim
-  - Il ne faut surtout pas oublier de mettre cette clé dans le fichier de zone du DNS.
+  - Il ne faut surtout pas oublier de mettre cette clé dans le fichier de zone du DNS(se sera la clé publique).
 - Il faut s'assurer par après que docker-compose est installé.
 - Si c'est le cas: 
   - sudo docker-compose up -d mail
