@@ -12,9 +12,9 @@ Commençons par le commencement:
   - Le dernier sert justement à stocker toutes les variables d'environnements qu'utilise le docker-compose (le fichier de 
   configuration du serveur mail)
 - Pour pouvoir avoir accès aux fonctions du fichier setup.sh, il faut changer les permissions avec la commande:
-  -sudo chmod 755 setup.sh
+  - sudo chmod 755 setup.sh
 - Ensuite, nous pouvons créer les divers utilisateurs mails:
-  - ./setup.sh email add <user@domain> [<password>]
+  - ./setup.sh email add <user@domain> <password>
 - Pour plus de sécurité, on peut mettre une clé qui va chiffrer les mails que l'on envoie et que l'on reçoit:
   - ./setup.sh config dkim
   - Il ne faut surtout pas oublier de mettre cette clé dans le fichier de zone du DNS.
