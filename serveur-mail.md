@@ -6,10 +6,10 @@
   - curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist
   - curl -o environnement.env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist
 
-  - Le premier fichier va servir pour stocker toute les fonctions dont nous auront besoin lors de la création du serveur.
-  - Le second est le fichier qui va servir à lancer le container avec toutes ces options (variables d'environnements, ports, 
+    - Le premier fichier va servir pour stocker toute les fonctions dont nous auront besoin lors de la création du serveur.
+    - Le second est le fichier qui va servir à lancer le container avec toutes ces options (variables d'environnements, ports, 
   volume, nom de l'image, domaine de votre site, nom du container, ...).
-  - Le dernier sert justement à stocker toutes les variables d'environnements qu'utilise le docker-compose (le fichier de 
+    - Le dernier sert justement à stocker toutes les variables d'environnements qu'utilise le docker-compose (le fichier de 
   configuration du serveur mail)
 - Pour pouvoir avoir accès aux fonctions du fichier setup.sh, il faut changer les permissions avec la commande:
   - sudo chmod 755 setup.sh
